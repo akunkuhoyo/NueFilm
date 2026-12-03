@@ -1,4 +1,4 @@
-name: Build Android test APK
+name: Build standalone Android test APK
 on:
   push:
     paths:
