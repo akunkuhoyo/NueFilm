@@ -16,4 +16,4 @@ The updater checks NueFilm GitHub releases. No APK release is included; configur
 
 ## Attribution and license
 
-Based on Valora Film by the Valora Film Team and contributors. See [LICENSE](LICENSE) for the original Apache 2.0 license. The original provider integration references are retained where needed for compatibility. This repository is an independent adaptation. Existing launcher graphics may still contain previous branding.
+Based on Valora Film by the Valora Film Team and contributors. See [LICENSE](LICENSE) for the original Apache 2.0 license. The original provider integration references are retained where needed for compatibility. This repository is an independent adaptation.
