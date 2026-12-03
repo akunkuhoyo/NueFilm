@@ -24,13 +24,18 @@ jobs:
         run: npm ci
       - name: Generate Android project
         run: CI=1 npx expo prebuild --platform android --no-install
-      - name: Build test APK
+      - name: Build standalone test APK
         working-directory: android
-        run: ./gradlew assembleDebug --no-daemon --max-workers=2 -PreactNativeArchitectures=arm64-v8a
+        env:
+          MYAPP_UPLOAD_STORE_FILE: debug.keystore
+          MYAPP_UPLOAD_STORE_PASSWORD: android
+          MYAPP_UPLOAD_KEY_ALIAS: androiddebugkey
+          MYAPP_UPLOAD_KEY_PASSWORD: android
+        run: ./gradlew assembleRelease --no-daemon --max-workers=2 -PreactNativeArchitectures=arm64-v8a
       - name: Upload test APK
         uses: actions/upload-artifact@v4
         with:
           name: NueFilm-test-apk
-          path: android/app/build/outputs/apk/debug/*.apk
+          path: android/app/build/outputs/apk/release/*.apk
           if-no-files-found: error
           retention-days: 7
