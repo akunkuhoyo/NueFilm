@@ -49,6 +49,7 @@ module.exports = () => {
       'react-native-google-cast',
       {
         expandedController: true,
+        androidPlayServicesCastFrameworkVersion: '22.2.0',
       },
     ],
     [
